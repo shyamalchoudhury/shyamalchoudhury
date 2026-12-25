@@ -9,8 +9,8 @@ Computing at C-DAC.
 I build AI-powered applications using Python, Machine
 Learning and Computer Vision.
 
-- 🔭 Building AttendX
-- 🌱 Exploring Accelerated AI and HPC
-- 💻 Interested in Machine Learning and Python Development
-- 📍 Guwahati, Assam, India
-- 🤝 Open to internships and entry-level opportunities
+-  Building AttendX
+-  Exploring Accelerated AI and HPC
+-  Interested in Machine Learning and Python Development
+-  Guwahati, Assam, India
+-  Open to internships and entry-level opportunities
