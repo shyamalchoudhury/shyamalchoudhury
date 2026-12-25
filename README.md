@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Shyamal Choudhury 👋
 
-<!--
-**shyamalchoudhury/shyamalchoudhury** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### AI/ML | Python Developer | High-Performance Computing
 
-Here are some ideas to get you started:
+I'm a final-year MCA student at Royal Global University,
+Guwahati, pursuing advanced training in High-Performance
+Computing at C-DAC.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I build AI-powered applications using Python, Machine
+Learning and Computer Vision.
+
+- 🔭 Building AttendX
+- 🌱 Exploring Accelerated AI and HPC
+- 💻 Interested in Machine Learning and Python Development
+- 📍 Guwahati, Assam, India
+- 🤝 Open to internships and entry-level opportunities
