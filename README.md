@@ -1,27 +1,12 @@
-<h1 align="center">Hi, I'm Shyamal Choudhury 👋</h1>
-
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=20&amp;pause=1200&amp;center=true&amp;vCenter=true&amp;width=700&amp;height=48&amp;lines=MCA+Student+%7C+Batch+of+2027;Learning+AI%2FML+and+Python;Exploring+High-Performance+Computing;Building+projects+and+learning+in+public&amp;color=5EEAD4">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=20&amp;pause=1200&amp;center=true&amp;vCenter=true&amp;width=700&amp;height=48&amp;lines=MCA+Student+%7C+Batch+of+2027;Learning+AI%2FML+and+Python;Exploring+High-Performance+Computing;Building+projects+and+learning+in+public&amp;color=0F766E" alt="MCA student, learning AI/ML and Python, exploring HPC, building projects" width="700">
-  </picture>
+  <img src="./profile-banner.svg" width="100%" alt="Shyamal Choudhury | MCA 2027 | AI/ML, Python and HPC">
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/shyamal-choudhury-545196363/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="Connect on LinkedIn">
-  </a>
-  <a href="https://attend-x-landing-page-two.vercel.app/">
-    <img src="https://img.shields.io/badge/AttendX-Live%20Project-0F766E?style=for-the-badge&amp;logo=vercel&amp;logoColor=white" alt="AttendX live project">
-  </a>
-  <a href="https://github.com/shyamalchoudhury?tab=repositories">
-    <img src="https://img.shields.io/badge/GitHub-Repositories-24292F?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Explore my repositories">
-  </a>
+  <strong><a href="https://www.linkedin.com/in/shyamal-choudhury-545196363/">LinkedIn</a> · <a href="https://github.com/shyamalchoudhury?tab=repositories">Repositories</a> · <a href="https://attend-x-landing-page-two.vercel.app/">AttendX</a> · <a href="https://medium.com/@shyamalchoudhuryofficial">Medium</a></strong>
 </p>
 
-<p align="center">
-  📍 Guwahati, Assam, India &nbsp; · &nbsp; 🎓 MCA 2027 &nbsp; · &nbsp; 🌱 Always learning
-</p>
+<p align="center">📍 Guwahati, Assam, India &nbsp; · &nbsp; 🎓 MCA 2027 &nbsp; · &nbsp; 🌱 Always learning</p>
 
 ---
 
@@ -72,33 +57,12 @@ I'm gradually exploring open-source development and learning how to contribute t
 
 ## 🧰 Technologies I work with
 
-**Programming and data**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
-
-**AI and machine learning**
-
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![Computer Vision](https://img.shields.io/badge/Computer%20Vision-0F766E?style=flat-square)
-![CatBoost](https://img.shields.io/badge/CatBoost-FFCC00?style=flat-square&logoColor=black)
-![LightGBM](https://img.shields.io/badge/LightGBM-2C7A7B?style=flat-square)
-
-**Web development, cloud and tools**
-
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Google Cloud](https://img.shields.io/badge/Google%20Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+| Area | Tools and technologies |
+| :--- | :--- |
+| Programming and data | Python · SQL · NumPy · Pandas · Jupyter |
+| AI and machine learning | scikit-learn · Computer Vision · CatBoost · LightGBM |
+| Web and applications | Streamlit · Flask · HTML · CSS · JavaScript |
+| Cloud and development | Supabase · Google Cloud · Linux · Vercel · Git |
 
 ## 🌱 What I'm learning now
 
@@ -124,47 +88,20 @@ I've also completed Google Cloud Computing Foundations and earned Google Cloud s
 
 ## 📈 GitHub activity
 
-<p align="center">
-  <a href="https://github.com/shyamalchoudhury?tab=followers">
-    <img src="https://img.shields.io/github/followers/shyamalchoudhury?style=flat-square&amp;logo=github&amp;label=Followers&amp;color=0F766E" alt="GitHub followers">
-  </a>
-  <a href="https://github.com/shyamalchoudhury/attendX">
-    <img src="https://img.shields.io/github/stars/shyamalchoudhury/attendX?style=flat-square&amp;logo=github&amp;label=AttendX%20stars&amp;color=0F766E" alt="AttendX repository stars">
-  </a>
-  <a href="https://github.com/shyamalchoudhury/navapur-delivery-time-prediction">
-    <img src="https://img.shields.io/github/stars/shyamalchoudhury/navapur-delivery-time-prediction?style=flat-square&amp;logo=github&amp;label=ML%20project%20stars&amp;color=0F766E" alt="Navapur repository stars">
-  </a>
-</p>
+- [Browse my repositories](https://github.com/shyamalchoudhury?tab=repositories)
+- [Explore my contributions](https://github.com/shyamalchoudhury)
+- [View my open-source pull request](https://github.com/othorai/othor-ai/pull/330)
 
-<details open>
-<summary><strong>🔥 Contribution streak</strong></summary>
+The contribution calendar and activity history are available directly on my GitHub profile below this README.
 
-<p align="center">
-  <a href="https://github.com/shyamalchoudhury">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=shyamalchoudhury&amp;theme=dark&amp;hide_border=true">
-      <img src="https://streak-stats.demolab.com/?user=shyamalchoudhury&amp;theme=default&amp;hide_border=true" alt="GitHub contribution streak">
-    </picture>
-  </a>
-</p>
-
-[View my GitHub profile and contribution history →](https://github.com/shyamalchoudhury)
-
-</details>
+---
 
 ## 🤝 Let's connect
 
 I'm open to connecting with developers, learning from experienced engineers and exploring relevant internships, fresher roles and meaningful collaborations.
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/shyamal-choudhury-545196363/"><strong>LinkedIn</strong></a> &nbsp; | &nbsp;
-  <a href="https://github.com/shyamalchoudhury"><strong>GitHub</strong></a> &nbsp; | &nbsp;
-  <a href="https://medium.com/@shyamalchoudhuryofficial"><strong>Medium</strong></a>
+  <strong><a href="https://www.linkedin.com/in/shyamal-choudhury-545196363/">LinkedIn</a> · <a href="https://github.com/shyamalchoudhury">GitHub</a> · <a href="https://medium.com/@shyamalchoudhuryofficial">Medium</a></strong>
 </p>
 
----
-
 <p align="center"><em>Learning one concept, building one project, and getting a little better each day.</em></p>
-
-<!-- Dynamic images are provided by Readme Typing SVG, Shields.io and GitHub Readme Streak Stats.
-     Hosted services may occasionally be rate-limited; links and text remain usable. -->
