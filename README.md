@@ -3,105 +3,82 @@
 </p>
 
 <p align="center">
-  <strong><a href="https://www.linkedin.com/in/shyamal-choudhury-545196363/">LinkedIn</a> · <a href="https://github.com/shyamalchoudhury?tab=repositories">Repositories</a> · <a href="https://attend-x-landing-page-two.vercel.app/">AttendX</a> · <a href="https://medium.com/@shyamalchoudhuryofficial">Medium</a></strong>
+  <a href="https://www.linkedin.com/in/shyamal-choudhury-545196363/">LinkedIn</a> ·
+  <a href="https://github.com/shyamalchoudhury?tab=repositories">Repositories</a> ·
+  <a href="https://medium.com/@shyamalchoudhuryofficial">Medium</a>
 </p>
-
-<p align="center">📍 Guwahati, Assam, India &nbsp; · &nbsp; 🎓 MCA 2027 &nbsp; · &nbsp; 🌱 Always learning</p>
 
 ---
 
-## 👨‍💻 A little about me
+## About Me
 
-I'm a final-year MCA student at Royal Global University, Guwahati, with a growing interest in Artificial Intelligence, Machine Learning, Python and High-Performance Computing.
+Hi, I'm Shyamal, a final-year MCA student at Royal Global University, Guwahati.
 
-Through my ACC-HPC training at C-DAC, academic projects, hackathons and open-source contributions, I'm learning how to connect the concepts I study with real-world problems. I'm especially interested in building useful applications and understanding how they work under the hood.
+I'm currently learning about Artificial Intelligence, Machine Learning and High-Performance Computing. Alongside my MCA, I'm pursuing ACC-HPC training at C-DAC, which has introduced me to areas such as parallel computing, Linux, networking and cloud computing.
 
-I'm currently exploring internships and entry-level opportunities where I can learn, contribute and grow as a developer.
+I use GitHub to document what I learn, experiment with new concepts and work on personal projects. There's still a lot I'd like to understand, particularly how machine learning models can be used to solve practical problems.
 
-## 🚀 Featured projects
+## Projects
 
-| Project | What I'm building | Explore |
-| :--- | :--- | :--- |
-| **AttendX** | Classroom attendance prototype using facial and speaker recognition, Python, Streamlit and Supabase. | [Source code](https://github.com/shyamalchoudhury/attendX) · [Live app](https://attend-main.streamlit.app/) |
-| **AttendX Landing Page** | Responsive Flask website with interactive animations, feature previews and visual walkthroughs. | [Source code](https://github.com/shyamalchoudhury/AttendX-landing-page) · [Website](https://attend-x-landing-page-two.vercel.app/) |
-| **Navapur Delivery Time Prediction** | Solo regression project developed during AI Confluence 2026, IIT Guwahati. | [Repository](https://github.com/shyamalchoudhury/navapur-delivery-time-prediction) · [Colab](https://colab.research.google.com/github/shyamalchoudhury/navapur-delivery-time-prediction/blob/f8fc3e4e421a00de8e5796a855a44c6ce69d796b/AI_Confluence_2026_Fleet_Ensemble.ipynb) |
-| **AI/ML Learning Journey** | Hands-on Python exercises, NumPy, Pandas, SQL and data analysis notebooks. | [Learning repository](https://github.com/shyamalchoudhury/AI-ML-learning-journey) |
+| Project | Description |
+|---|---|
+| [AttendX](https://github.com/shyamalchoudhury/attendX) | A classroom attendance application exploring facial and voice recognition. |
+| [AttendX Landing Page](https://github.com/shyamalchoudhury/AttendX-landing-page) | A website presenting the features and workflow of AttendX. |
+| [Navapur Delivery Time Prediction](https://github.com/shyamalchoudhury/navapur-delivery-time-prediction) | A regression project developed during AI Confluence 2026 at IIT Guwahati. |
+| [AI/ML Learning Journey](https://github.com/shyamalchoudhury/AI-ML-learning-journey) | My personal collection of notebooks, study notes and practical exercises. |
 
-<details>
-<summary><strong>📊 Explore my hackathon experience</strong></summary>
+### AI Confluence 2026
 
-### AI Confluence 2026 · IIT Guwahati
+I participated individually in the online category of the AI Confluence hackathon at IIT Guwahati. The challenge gave me an opportunity to experiment with feature engineering, regression models and model evaluation.
 
-I participated individually in the online category, working on a food-delivery time prediction challenge. The experience helped me understand feature engineering, model validation, regression metrics and the importance of reproducible experiments.
+- Online private leaderboard rank: 5th
+- Private RMSE: 5.58884 minutes
+- Received a participation certificate
 
-- **5th** on the eligible online private leaderboard (13th overall).
-- **Private RMSE:** 5.58884 minutes.
-- **Public RMSE improvement:** approximately 40.9% across eight submissions.
-- Explored CatBoost, LightGBM and ensemble modeling with AI coding assistance.
+[View the project](https://github.com/shyamalchoudhury/navapur-delivery-time-prediction)
 
-These are leaderboard results, separate from final judging and awards.
+## Technologies I've Worked With
 
-[View project documentation and results →](https://github.com/shyamalchoudhury/navapur-delivery-time-prediction)
+| Area | Technologies |
+|---|---|
+| Programming | Python, Java, SQL |
+| Data Analysis | NumPy, Pandas, Matplotlib, Seaborn |
+| Machine Learning | Scikit-learn, CatBoost, LightGBM |
+| Web Development | HTML, CSS, JavaScript, Flask, Streamlit |
+| Cloud & Systems | Google Cloud, Supabase, Linux, Vercel |
+| Development Tools | Git, GitHub, Jupyter Notebook |
 
-</details>
+## Currently Learning
 
-<details>
-<summary><strong>🌍 Open-source contributions</strong></summary>
-
-I'm gradually exploring open-source development and learning how to contribute to existing codebases.
-
-- [My contribution to Othor AI, PR #330](https://github.com/othorai/othor-ai/pull/330) — submitted a fiscal-year date handling fix.  
-- Practising Git workflows, reading existing implementations and learning from code review.
-
-</details>
-
-## 🧰 Technologies I work with
-
-| Area | Tools and technologies |
-| :--- | :--- |
-| Programming and data | Python · SQL · NumPy · Pandas · Jupyter |
-| AI and machine learning | scikit-learn · Computer Vision · CatBoost · LightGBM |
-| Web and applications | Streamlit · Flask · HTML · CSS · JavaScript |
-| Cloud and development | Supabase · Google Cloud · Linux · Vercel · Git |
-
-## 🌱 What I'm learning now
-
-| Focus area | My current direction |
-| :--- | :--- |
-| **AI / ML** | Regression, supervised learning, model evaluation and practical projects |
-| **High-Performance Computing** | Parallel programming, accelerated computing and HPC architecture through C-DAC ACC-HPC |
-| **Cloud & systems** | Cloud fundamentals, Linux, networking and deployment |
-| **Problem-solving** | Developing my DSA fundamentals in Java |
+- Supervised machine learning and model evaluation
+- Data structures and algorithms using Java
+- Parallel programming and high-performance computing
+- Cloud computing and application deployment
 
 <details>
-<summary><strong>🎓 Education and credentials</strong></summary>
+<summary><strong>Education and Training</strong></summary>
 
 | Programme | Institution |
-| :--- | :--- |
-| Master of Computer Applications (MCA), expected 2027 | Royal Global University |
-| Accelerated Computing and High-Performance Computing training | C-DAC |
-| Bachelor of Computer Applications (BCA) | Gauhati University |
+|---|---|
+| Master of Computer Applications (2025–2027) | Royal Global University |
+| ACC-HPC Training | C-DAC |
+| Bachelor of Computer Applications (2020–2023) | Gauhati University |
 
-I've also completed Google Cloud Computing Foundations and earned Google Cloud skill badges. I'm continuing to develop the practical skills behind these credentials.
+Completed Google Cloud Computing Foundations and currently working on strengthening my practical cloud skills.
 
 </details>
 
-## 📈 GitHub activity
+<details>
+<summary><strong>Open-Source Learning</strong></summary>
 
-- [Browse my repositories](https://github.com/shyamalchoudhury?tab=repositories)
-- [Explore my contributions](https://github.com/shyamalchoudhury)
-- [View my open-source pull request](https://github.com/othorai/othor-ai/pull/330)
+I'm beginning to explore open-source development and learning how to understand existing codebases, identify issues and contribute meaningful changes.
 
-The contribution calendar and activity history are available directly on my GitHub profile below this README.
+- [Othor AI Pull Request #330](https://github.com/othorai/othor-ai/pull/330) — submitted a fix related to fiscal-year date handling.
 
----
+</details>
 
-## 🤝 Let's connect
+## Connect
 
-I'm open to connecting with developers, learning from experienced engineers and exploring relevant internships, fresher roles and meaningful collaborations.
+I'm open to learning from others, collaborating on projects and exploring opportunities where I can develop my skills further.
 
-<p align="center">
-  <strong><a href="https://www.linkedin.com/in/shyamal-choudhury-545196363/">LinkedIn</a> · <a href="https://github.com/shyamalchoudhury">GitHub</a> · <a href="https://medium.com/@shyamalchoudhuryofficial">Medium</a></strong>
-</p>
-
-<p align="center"><em>Learning one concept, building one project, and getting a little better each day.</em></p>
+[LinkedIn](https://www.linkedin.com/in/shyamal-choudhury-545196363/) | [Medium](https://medium.com/@shyamalchoudhuryofficial)
